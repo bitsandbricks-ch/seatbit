@@ -26,14 +26,14 @@
   },
   "dependencies": {
     "@bitsandbricks/tokens": "0.3.0",
-    "age-encryption": "^0.3.1",
+    "age-encryption": "^0.4.0",
     "aws4fetch": "^1.0.20",
-    "better-auth": "^1.7.27",
+    "better-auth": "^1.7.31",
     "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
-    "highs": "^1.16.0",
-    "next": "16.4.6",
-    "nodemailer": "^10.6.1",
+    "highs": "^1.16.1",
+    "next": "16.5.3",
+    "nodemailer": "^10.6.8",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "^0.0.1",
@@ -41,8 +41,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/turbopack": "4.3.5",
     "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^26",
@@ -52,11 +52,11 @@
     "@types/react-dom": "^19",
     "drizzle-kit": "^0.31.11",
     "eslint": "^10",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.3",
     "playwright": "^1.65.0",
     "pngjs": "^7.0.0",
     "tailwindcss": "4.3.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6"
   }
 }
